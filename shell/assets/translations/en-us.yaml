@@ -1733,6 +1733,7 @@ cluster:
         storageClass: Storage Class
       reservedMemory: Reserved Memory
       sshUser: SSH User
+      vmCpuModel: VM CPU Model
       userData:
         label: User Data Template
         title: "User Data:"
@@ -1790,6 +1791,9 @@ cluster:
       sshUser:
         placeholder: e.g. ubuntu
         toolTip: SSH user to login with the selected OS image.
+      vmCpuModel:
+        placeholder: e.g. IvyBridge
+        toolTip: CPU model to use for the virtual machine.
     kubeconfigSecret:
         nameRequired: Cluster name is required.
         error: 'Error generating Harvester kubeconfig secret: {err}'

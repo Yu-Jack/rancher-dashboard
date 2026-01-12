@@ -1291,6 +1291,22 @@ export default {
         </div>
       </div>
 
+      <div class="row mt-20">
+        <div class="col span-6">
+          <LabeledInput
+            v-model:value="value.vmCpuModel"
+            label-key="cluster.credential.harvester.vmCpuModel"
+            :required="false"
+            :mode="mode"
+            :disabled="disabled"
+            :placeholder="
+              t('cluster.harvester.machinePool.vmCpuModel.placeholder')
+            "
+            tooltip-key="cluster.harvester.machinePool.vmCpuModel.toolTip"
+          />
+        </div>
+      </div>
+
       <h2 class="mt-20">
         {{ t('cluster.credential.harvester.volume.title') }}
       </h2>
